@@ -1,3 +1,5 @@
+// Historical backend example. The Expo prototype uses lib/mockApi.ts;
+// neither drizzle-kit nor the shared database schema is part of this client.
 import { defineConfig } from "drizzle-kit";
 
 if (!process.env.DATABASE_URL) {
